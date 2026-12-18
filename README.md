@@ -1,21 +1,16 @@
 <div align="center">
 
-<img src="assets/domain.svg" width="100%" alt="Limitless – Medizinstudent, Rust, Anime & Manga">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sasuke-still.webp">
+  <img src="assets/sasuke.webp" width="100%" alt="Sasuke awakening his Mangekyō Sharingan">
+</picture>
 
-<br><br>
+<img src="assets/name.svg" width="100%" alt="Lee-cher">
 
-<img src="https://skillicons.dev/icons?i=rust,python,git,github,linux,vscode&theme=dark" alt="Rust, Python, Git, GitHub, Linux, VS Code">
+medicine by day. code by night. waifus all day.
 
-<br><br>
+<img src="assets/skills.svg" width="100%" alt="Rust, Python, Linux">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Lee-cher&show_icons=true&hide_border=true&bg_color=070A24&title_color=8FD0FF&icon_color=6C7BFF&text_color=E8E4F5" alt="GitHub-Statistik">
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Lee-cher&color=3B4BC8&style=flat-square&label=Views" alt="Profilaufrufe">
-
-<br><br>
-
-<img src="assets/footer.svg" width="100%" alt="">
+<img src="assets/mangekyou.svg" width="100%" alt="">
 
 </div>
