@@ -12,14 +12,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/tagline-light.svg">
-  <img src="assets/tagline-dark.svg" width="100%" alt="medicine by day. code by night. waifus for life.">
+  <img src="assets/tagline-dark.svg" width="100%" alt="medicine by day. code by night. distracted by">
 </picture>
+
+<img src="assets/waifus.svg" width="64%" alt="waifus">
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg">
   <img src="assets/skills-dark.svg" width="100%" alt="Rust, Python, Linux">
 </picture>
 
-<img src="assets/mangekyou.svg" width="100%" alt="">
+<img src="assets/symbols.svg" width="100%" alt="">
 
 </div>
