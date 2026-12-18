@@ -7,7 +7,7 @@
 
 <img src="assets/name.svg" width="100%" alt="Lee-cher">
 
-medicine by day. code by night. waifus all day.
+<img src="assets/tagline.svg" width="100%" alt="medicine by day. code by night. waifus for life.">
 
 <img src="assets/skills.svg" width="100%" alt="Rust, Python, Linux">
 
