@@ -5,11 +5,20 @@
   <img src="assets/sasuke.webp" width="100%" alt="Sasuke awakening his Mangekyō Sharingan">
 </picture>
 
-<img src="assets/name.svg" width="100%" alt="Lee-cher">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/name-light.svg">
+  <img src="assets/name-dark.svg" width="100%" alt="Lee-cher">
+</picture>
 
-<img src="assets/tagline.svg" width="100%" alt="medicine by day. code by night. waifus for life.">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/tagline-light.svg">
+  <img src="assets/tagline-dark.svg" width="100%" alt="medicine by day. code by night. waifus for life.">
+</picture>
 
-<img src="assets/skills.svg" width="100%" alt="Rust, Python, Linux">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg">
+  <img src="assets/skills-dark.svg" width="100%" alt="Rust, Python, Linux">
+</picture>
 
 <img src="assets/mangekyou.svg" width="100%" alt="">
 
