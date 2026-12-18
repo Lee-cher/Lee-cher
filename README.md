@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/tagline-light.svg">
-  <img src="assets/tagline-dark.svg" width="100%" alt="medicine by day. code by night. distracted by">
+  <img src="assets/tagline-dark.svg" width="100%" alt="medicine by day. code by night. but my true passion is">
 </picture>
 
 <img src="assets/waifus.svg" width="64%" alt="waifus">
