@@ -10,13 +10,15 @@ How the profile should look. It alternates between two worlds.
 <th>Comic</th>
 </tr>
 <tr>
-<td><a href="anime.mp4"><img src="anime.webp" alt="Anime world: Sasuke and the waifus lettering"></a></td>
-<td><a href="comic.mp4"><img src="comic.webp" alt="Comic world: Sentry and the hero lettering"></a></td>
+<td><img src="anime.webp" alt="Anime world: Sasuke and the waifus lettering"></td>
+<td><img src="comic.webp" alt="Comic world: Sentry and the hero lettering"></td>
+</tr>
+<tr>
+<td align="center"><a href="anime.mp4?raw=true">Download video</a></td>
+<td align="center"><a href="comic.mp4?raw=true">Download video</a></td>
 </tr>
 </table>
 
-Click a preview to open the full video.
-
-[Anime video](anime.mp4) · [Comic video](comic.mp4) · [Live profile](https://github.com/Lee-cher)
+[See it live](https://github.com/Lee-cher)
 
 </div>
