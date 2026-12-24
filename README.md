@@ -1,17 +1,30 @@
-<div align="center">
+<p><img src="assets/banner.svg" width="100%" alt="Lee-cher. Medicine by day. Code by night. Full-time hero. A hero stands in the rubble at night and raises his fist."></p>
 
-<picture>
-  <source media="(max-width: 767px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still-light.webp">
-  <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still-dark.webp">
-  <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="assets/mobile-light.webp">
-  <source media="(max-width: 767px)" srcset="assets/mobile-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Lee-cher. medicine by day. code by night. but my true passion is waifus. full-time hero.">
-</picture>
+### ~~About me~~ Mine now.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/tools-light.svg">
-  <img src="assets/tools-dark.svg" width="380" alt="I use Rust, Python and Linux">
-</picture>
+Hi. Deadpool here. Lee-cher went to get snacks and left the README unlocked. Rookie mistake.
 
-</div>
+~~Passionate developer with strong communication skills.~~ Wow. No. Let me fix that.
+
+You're looking at **your favorite larp code daddy**. Self-awarded title. There was a ceremony. I was the only guest.
+
+Loves waifus. Reads manga right to left, comics front to back and error messages never. I've seen the shelf. Some of those volumes are load-bearing.
+
+```diff
+- skills: teamwork, synergy, Excel
++ skills: Python, Rust, Linux, one whole anime per night
+```
+
+<details>
+<summary><b>Do not click this</b></summary>
+<br>
+
+You clicked. We're going to get along.
+
+Quick, while we're alone: the games backlog is real, the sleep schedule is not, and the hero on top did all his own stunts.
+
+Footsteps. Act normal. Star something.
+
+</details>
+
+<sub>Edited by Deadpool. Lee-cher still thinks the password is safe.<br>Unofficial parody. Not affiliated with Marvel.</sub>
