@@ -2,13 +2,13 @@
 
 ### ~~About me~~ Mine now.
 
-Hi. Deadpool here. Lee-cher went to get snacks and left the README unlocked. Rookie mistake.
+Hewwooo~:3! Deadpool here. He left the README unlocked. Aww. Rookie mistake.
 
-~~Passionate developer with strong communication skills.~~ Wow. No. Let me fix that.
+~~Passionate developer with strong communication skills.~~ Yeah, no. Let's try something less LinkedIn.
 
-You're looking at **your favorite larp code daddy**. Self-awarded title. There was a ceremony. I was the only guest.
+You're looking at **your favorite larp code daddy**.
 
-Loves waifus. Reads manga right to left, comics front to back and error messages never. I've seen the shelf. Some of those volumes are load-bearing.
+He loves waifus. Calls the figures "investments" and the hentai "cultural research". I checked the collection. The financial returns are questionable. So is the research.¯\(ツ)/¯
 
 ```diff
 - skills: teamwork, synergy, Excel
@@ -19,11 +19,15 @@ Loves waifus. Reads manga right to left, comics front to back and error messages
 <summary><b>Do not click this</b></summary>
 <br>
 
-You clicked. We're going to get along.
+Ehehe. You clicked. I like you already.
 
-Quick, while we're alone: the games backlog is real, the sleep schedule is not, and the hero on top did all his own stunts.
+Ykyk the game backlog is growing, the sleep schedule is dead, and somewhere in this mess there's actually some working code.
 
-Footsteps. Act normal. Star something.
+Oh, and the hero in the banner? Totally me. Don't fact-check that:) 
+
+Wait. Footsteps.
+
+Quick, act natural. Star something.
 
 </details>
 
