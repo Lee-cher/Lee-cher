@@ -1,6 +1,6 @@
 <p><img src="assets/banner.svg" width="100%" alt="Lee-cher. Medicine by day. Code by night. Full-time hero. A hero stands in the rubble at night and raises his fist."></p>
 
-### your favorite larp code daddy
+### your friendly neighborhood coder
 
 I love anime, comics and being lazy.
 
