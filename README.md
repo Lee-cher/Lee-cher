@@ -8,4 +8,4 @@ Sometimes I code. Mostly I just procrastinate.
 
 Into reverse engineering. Bad at it, but into it.
 
-`Python` `Rust` `Linux` `professional napper`
+`Python` `Rust` `Linux` `2D > 3D`
